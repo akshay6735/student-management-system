@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Student Management System</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="app-header">
+    <h1>Student Management System</h1>
+  </header>
+
+  <main class="container">
+   
+    <section class="stats" id="statsSection">
+      <div class="stat-card">
+        <span class="stat-number" id="totalCount">0</span>
+        <span class="stat-label">Total Students</span>
+      </div>
+      <div class="stat-card course-breakdown" id="courseBreakdown">
+        <span class="stat-label">Per Course</span>
+        <div id="courseList" class="course-list"></div>
+      </div>
+    </section>
+
+    <section class="form-card">
+      <h2 id="formTitle">Add Student</h2>
+      <form id="studentForm">
+        <input type="hidden" id="studentId" />
+
+        <div class="form-row">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="e.g. Akshay" required />
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="e.g. akshay@example.com" required />
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Phone</label>
+          <input type="text" id="phone" placeholder="e.g. 9876543210" required />
+        </div>
+
+        <div class="form-row">
+          <label for="course">Course</label>
+          <input type="text" id="course" placeholder="e.g. Computer Science" required />
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" id="submitBtn" class="btn btn-primary">Add Student</button>
+          <button type="button" id="cancelEditBtn" class="btn btn-secondary" style="display:none;">Cancel</button>
+        </div>
+
+        <p id="formError" class="form-error"></p>
+      </form>
+    </section>
+
+    <section class="search-card">
+      <input type="text" id="searchInput" placeholder="Search by details" />
+    </section>
+
+    <!-- Table -->
+    <section class="table-card">
+      <table id="studentTable">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Course</th>
+            <th>Enrolled On</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="studentTableBody">
+        
+        </tbody>
+      </table>
+      <p id="emptyState" class="empty-state" style="display:none;">No students found.</p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

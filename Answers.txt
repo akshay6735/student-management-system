@@ -1,0 +1,15 @@
+Student Management System - Write-up
+
+1. How do your three layers connect?
+The webpage sends data to the Flask server using fetch(). Flask checks
+the data and saves it to MySQL using SQL queries. Then Flask sends the
+result back as JSON, and the webpage updates itself without reloading.
+
+2. What was the hardest part and how did you solve it?
+The hardest part was running the Flask server - I kept typing "app.py"
+alone and it gave an error. I learned I had to type "python app.py" so
+Windows knows to run it using Python.
+
+3. What would you do differently with more time?
+I would add pagination so the table doesn't get too long, and maybe add
+a login system so only authorized people can edit or delete student data.
